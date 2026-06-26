@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block tabs %}
+  {% if config.extra.billline_subheader %}
+    {% set current_url = page.url if page and page.url else '' %}
+    <nav class="md-tabs" aria-label="Documentation sections">
+      <div class="md-grid">
+        <ul class="md-tabs__list">
+          {% for item in config.extra.billline_subheader %}
+            <li class="md-tabs__item">
+              <a
+                href="{{ item.href | url }}"
+                class="md-tabs__link{% if item.match is defined and current_url.startswith(item.match) %} md-tabs__link--active{% endif %}"
+              >
+                {{ item.label }}
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </nav>
+  {% endif %}
+{% endblock %}

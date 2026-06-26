@@ -1,0 +1,141 @@
+site_name: Documentation
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  logo: assets/images/logo.svg     
+  favicon: assets/images/favicon.png
+  features:
+    - navigation.tabs
+    # - navigation.instant - this one was disabled because it caused bug where the logo would load on the whole page for a split second before the page content loaded, which was not desired for our documentation.
+    - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    # - navigation.expand - this feature expands the navigation menu to show all items, which is not desired for our documentation.
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.select
+  palette:
+    - scheme: default
+      primary: blue
+      accent: deep purple
+  font:
+    text: Onest
+    code: Source Code Pro
+
+
+plugins:
+  - search
+  - macros
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: fade
+      width: 100%
+      height: auto
+      zoomable: true
+      draggable: true
+      auto_caption: false
+      caption_position: bottom
+
+
+
+extra_css:
+  - stylesheets/extra.css
+  - stylesheets/api-components.css
+  - stylesheets/signal-admonitions.css
+# the extra_css variable is used to include additional CSS files in the documentation site. In this case, it includes the extra.css file located in the stylesheets directory. This file contains custom styles that override or extend the default styles provided by the Material theme.
+
+extra_javascript:
+  - assets/javascripts/tables.js
+  - assets/javascripts/api-components.js
+# the extra_javascript variable is used to include additional JavaScript files in the documentation site. In this case, it includes the tables.js file located in the assets/javascripts directory. This file contains custom JavaScript code for enhancing table appearance.
+# Additionally, it includes the api-components.js file, which contains custom JavaScript code for enhancing API components. Material line selection is enabled by default, while normal drag-copying inside code text is preserved by the custom code-selection guard.
+
+copyright: 
+    "Sensus © 2026.
+    All rights reserved"
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/profile.php?id=61586790779199
+      name: Facebook
+
+    - icon: fontawesome/brands/instagram
+      link: https://www.instagram.com/sensus.tech/
+      name: Instagram
+
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/paymentswithsensus/
+      name: LinkedIn
+
+  billline_subheader:
+    - label: API Documentation
+      href: /
+      match: ""
+# the extra.billline_subheader variable is used in the overrides/main.html file to create a custom header for the documentation site. It contains a list of dictionaries, each representing a navigation item with a label, href, and match pattern.
+# note that in order to update subheader, you need to hardcode the href and match values, as they are used to determine which navigation item is active based on the current URL.
+
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      pygments_lang_class: true
+      guess_lang: true
+      default_lang: php
+      use_pygments: true
+      extend_pygments_lang:
+        - name: php
+          lang: php
+          options:
+            startinline: true
+      line_spans: __span
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.magiclink
+  - pymdownx.blocks.caption
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - tables
+
+use_directory_urls: true
+
+
+nav:
+  - API Documentation:
+      - Getting Started: index.md
+      - Gate Payin Orders: 
+          - Create Gate Payin Order: gate-payin/create-gate-payin-order.md
+          - Submit Gate Payin Card Data: gate-payin/submit-gate-payin-card-data.md
+          - Gate Payin Order Retrieval:
+              - Overview: gate-payin/get-gate-payin-order.md
+              - Get Gate Payin Order by ID: gate-payin/get-gate-payin-order-by-id.md
+              - Get Gate Payin Order by Reference: gate-payin/get-gate-payin-order-by-reference.md
+              - Get List of Gate Payin Orders: gate-payin/get-list-of-gate-payin-orders.md
+      - Gate Payout Orders:
+          - Create Gate Payout Order: gate-payout/create-gate-payout-order.md
+          - Gate Payout Order Retrieval:
+              - Overview: gate-payout/get-gate-payout-order.md
+              - Get Gate Payout Order by ID: gate-payout/get-gate-payout-order-by-id.md
+              - Get Gate Payout Order by Reference: gate-payout/get-gate-payout-order-by-reference.md
+              - Get List of Gate Payout Orders: gate-payout/get-list-of-gate-payout-orders.md
+      - Balances: balances.md
+      - Webhooks: webhooks.md
+      - Authentication: authentication.md
+
+      
+    
