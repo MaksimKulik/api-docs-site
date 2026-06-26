@@ -1,0 +1,1890 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../..">
+      
+      
+        <link rel="next" href="../submit-gate-payin-card-data/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Create Gate Payin Order - Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Onest:300,300i,400,400i,700,700i%7CSource+Code+Pro:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Onest";--md-code-font:"Source Code Pro"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/api-components.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/signal-admonitions.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#create-gate-payin-order" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Documentation" class="md-header__button md-logo" aria-label="Documentation" data-md-component="logo">
+      
+  <img src="../../assets/images/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Create Gate Payin Order
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="deep-purple" aria-hidden="true" type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+  
+    
+    <nav class="md-tabs" aria-label="Documentation sections">
+      <div class="md-grid">
+        <ul class="md-tabs__list">
+          
+            <li class="md-tabs__item">
+              <a href="/" class="md-tabs__link md-tabs__link--active">
+                API Documentation
+              </a>
+            </li>
+          
+        </ul>
+      </div>
+    </nav>
+  
+
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Documentation" class="md-nav__button md-logo" aria-label="Documentation" data-md-component="logo">
+      
+  <img src="../../assets/images/logo.svg" alt="logo">
+
+    </a>
+    Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Documentation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API Documentation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_2" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_1_2" id="__nav_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gate Payin Orders
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Gate Payin Orders
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create Gate Payin Order
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create Gate Payin Order
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#endpoint" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Endpoint
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../submit-gate-payin-card-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Submit Gate Payin Card Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_2_3">
+        
+          
+          <label class="md-nav__link" for="__nav_1_2_3" id="__nav_1_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gate Payin Order Retrieval
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Gate Payin Order Retrieval
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-gate-payin-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-gate-payin-order-by-id/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Get Gate Payin Order by ID
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-gate-payin-order-by-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Get Gate Payin Order by Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-list-of-gate-payin-orders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Get List of Gate Payin Orders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_3">
+        
+          
+          <label class="md-nav__link" for="__nav_1_3" id="__nav_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gate Payout Orders
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Gate Payout Orders
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gate-payout/create-gate-payout-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create Gate Payout Order
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_3_2">
+        
+          
+          <label class="md-nav__link" for="__nav_1_3_2" id="__nav_1_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gate Payout Order Retrieval
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Gate Payout Order Retrieval
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gate-payout/get-gate-payout-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gate-payout/get-gate-payout-order-by-id/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Get Gate Payout Order by ID
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gate-payout/get-gate-payout-order-by-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Get Gate Payout Order by Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gate-payout/get-list-of-gate-payout-orders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Get List of Gate Payout Orders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../balances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Balances
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../webhooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Webhooks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../authentication/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden="">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#endpoint" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Endpoint
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+
+<h1 id="create-gate-payin-order">Create Gate Payin Order<a class="headerlink" href="#create-gate-payin-order" title="Permanent link">¶</a></h1>
+<p>Creates a new gate payin order.</p>
+<div class="admonition info">
+<p class="admonition-title">Gate Payin Order</p>
+<p>A gate payin order is a payin operation created for a merchant gate payment method. In Sensus, payin orders represent incoming funds from an external source to a merchant or gate balance.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Idempotency</p>
+<p>Idempotency prevents duplicate payment requests by using the unique <code class="language-scdoc highlight">reference_id</code> value.</p>
+<p>Each <code class="language-scdoc highlight">reference_id</code> should identify one payment request and must be unique within the merchant context. If the same <code class="language-scdoc highlight">reference_id</code> is submitted again for the same context, the system can detect the request as a duplicate.</p>
+<p>Use a newly generated UUID or another stable unique value for each new payment request, especially when generating <code class="language-scdoc highlight">reference_id</code> values automatically.</p>
+</div>
+<!-- ===================== ENDPOINT ===================== -->
+
+<h2 id="endpoint">Endpoint<a class="headerlink" href="#endpoint" title="Permanent link">¶</a></h2>
+<p><span class="api-method post">POST</span> <code class="language-text highlight">/a/gate-payin-orders</code></p>
+<!-- ===================== REQUEST EXAMPLE ===================== -->
+
+<section class="api-code-card api-code-tabs api-code-card--aside" data-api-code-type="request">
+  <div class="api-code-card__header">
+    <div class="api-code-card__endpoint">
+      <span class="api-code-method api-code-method--post">POST</span>
+      <code>/a/gate-payin-orders</code>
+    </div>
+    <details class="api-code-select">
+      <summary>HTTP</summary>
+      <div class="api-code-select__menu"></div>
+    </details>
+  </div>
+  <div class="api-code-card__body">
+    <div class="api-code-option is-active" data-label="HTTP" data-language="http" data-content-type="application/json" markdown="1">
+
+<div class="language-http highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">POST</span> <span class="nn">/a/gate-payin-orders</span> <span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="na">X-Merchant-Id</span><span class="o">:</span> <span class="l">3fa85f64-5717-4562-b3fc-2c963f66afa6</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="na">X-Signature</span><span class="o">:</span> <span class="l">&lt;generated-signature&gt;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="na">Content-Type</span><span class="o">:</span> <span class="l">application/json</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="na">Accept</span><span class="o">:</span> <span class="l">application/json</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="p">{</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">  </span><span class="nt">"reference_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"merchant-order-12345"</span><span class="p">,</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">  </span><span class="nt">"currency"</span><span class="p">:</span><span class="w"> </span><span class="s2">"USD"</span><span class="p">,</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">  </span><span class="nt">"amount"</span><span class="p">:</span><span class="w"> </span><span class="mf">100.00</span><span class="p">,</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">  </span><span class="nt">"merchant_gate_method_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"3fa85f64-5717-4562-b3fc-2c963f66afa6"</span><span class="p">,</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">  </span><span class="nt">"payment_method_data"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="nt">"payment_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://merchant.example/payment/12345"</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">  </span><span class="nt">"customer"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">    </span><span class="nt">"reference_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"customer-12345"</span><span class="p">,</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">    </span><span class="nt">"first_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"John"</span><span class="p">,</span>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">    </span><span class="nt">"last_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Doe"</span><span class="p">,</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">    </span><span class="nt">"email"</span><span class="p">:</span><span class="w"> </span><span class="s2">"user@example.com"</span><span class="p">,</span>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">    </span><span class="nt">"phone"</span><span class="p">:</span><span class="w"> </span><span class="s2">"+12025550123"</span><span class="p">,</span>
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">    </span><span class="nt">"address"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">      </span><span class="nt">"country"</span><span class="p">:</span><span class="w"> </span><span class="s2">"FR"</span><span class="p">,</span>
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="w">      </span><span class="nt">"city"</span><span class="p">:</span><span class="w"> </span><span class="s2">"New York"</span><span class="p">,</span>
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="w">      </span><span class="nt">"street"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Main Street 10"</span><span class="p">,</span>
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="w">      </span><span class="nt">"post_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"10001"</span>
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a><span class="w">  </span><span class="nt">"callback_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://merchant.example/callbacks/payin"</span><span class="p">,</span>
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a><span class="w">  </span><span class="nt">"return_urls"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a><span class="w">    </span><span class="nt">"success"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://merchant.example/payment/success"</span><span class="p">,</span>
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a><span class="w">    </span><span class="nt">"pending"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://merchant.example/payment/pending"</span><span class="p">,</span>
+</span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a><span class="w">    </span><span class="nt">"fail"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://merchant.example/payment/fail"</span>
+</span><span id="__span-0-33"><a id="__codelineno-0-33" name="__codelineno-0-33" href="#__codelineno-0-33"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34" href="#__codelineno-0-34"></a><span class="p">}</span>
+</span></code></pre></div>
+
+</div>
+  </div>
+</section>
+
+<!-- ===================== RESPONSE EXAMPLE ===================== -->
+
+<section class="api-code-card api-code-tabs api-code-card--aside" data-api-code-type="response">
+  <div class="api-code-card__header">
+    <div class="api-code-card__endpoint api-code-card__response-current">
+      <span class="api-code-status api-code-status--success">200</span>
+      <span class="api-code-card__response-text">OK. Payin order created successfully.</span>
+    </div>
+    <details class="api-code-select">
+      <summary>200</summary>
+      <div class="api-code-select__menu"></div>
+    </details>
+  </div>
+  <div class="api-code-card__body">
+    <div class="api-code-option is-active" data-label="200" data-language="json" data-content-type="application/json" data-status="200" data-status-text="OK. Payin order created successfully." markdown="1">
+
+<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"3fa85f64-5717-4562-b3fc-2c963f66afa6"</span><span class="p">,</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"3fa85f64-5717-4562-b3fc-2c963f66afa6"</span><span class="p">,</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">"reference_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"merchant-order-12345"</span><span class="p">,</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CREATED"</span><span class="p">,</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">  </span><span class="nt">"payment_source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CARD"</span><span class="p">,</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">  </span><span class="nt">"currency"</span><span class="p">:</span><span class="w"> </span><span class="s2">"USD"</span><span class="p">,</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">  </span><span class="nt">"amount"</span><span class="p">:</span><span class="w"> </span><span class="mf">100.00</span><span class="p">,</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">  </span><span class="nt">"merchant_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"3fa85f64-5717-4562-b3fc-2c963f66afa6"</span><span class="p">,</span>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">  </span><span class="nt">"payment_method_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"3fa85f64-5717-4562-b3fc-2c963f66afa6"</span><span class="p">,</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">  </span><span class="nt">"customer"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="w">    </span><span class="nt">"reference_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"customer-12345"</span><span class="p">,</span>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="w">    </span><span class="nt">"first_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"John"</span><span class="p">,</span>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="w">    </span><span class="nt">"last_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Doe"</span><span class="p">,</span>
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">    </span><span class="nt">"email"</span><span class="p">:</span><span class="w"> </span><span class="s2">"user@example.com"</span><span class="p">,</span>
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="w">    </span><span class="nt">"phone"</span><span class="p">:</span><span class="w"> </span><span class="s2">"+12025550123"</span><span class="p">,</span>
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="w">    </span><span class="nt">"address"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="w">      </span><span class="nt">"country"</span><span class="p">:</span><span class="w"> </span><span class="s2">"FR"</span><span class="p">,</span>
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a><span class="w">      </span><span class="nt">"city"</span><span class="p">:</span><span class="w"> </span><span class="s2">"New York"</span><span class="p">,</span>
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a><span class="w">      </span><span class="nt">"street"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Main Street 10"</span><span class="p">,</span>
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a><span class="w">      </span><span class="nt">"post_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"10001"</span>
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a><span class="w">  </span><span class="nt">"pay_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://payment.example/pay/3fa85f64-5717-4562-b3fc-2c963f66afa6"</span><span class="p">,</span>
+</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a><span class="w">  </span><span class="nt">"return_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://merchant.example/payment/success"</span><span class="p">,</span>
+</span><span id="__span-1-26"><a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a><span class="w">  </span><span class="nt">"create_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-06-09T13:41:58.588Z"</span><span class="p">,</span>
+</span><span id="__span-1-27"><a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a><span class="w">  </span><span class="nt">"update_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-06-09T13:41:58.588Z"</span>
+</span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a><span class="p">}</span>
+</span></code></pre></div>
+
+</div>
+  </div>
+</section>
+
+<!-- ===================== HEADERS ===================== -->
+
+<section class="api-doc api-section">
+  <div class="api-section__header">
+    <h2 class="api-section__title">Headers</h2>
+  </div>
+  <div class="api-section__body">
+    <div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">X-Merchant-Id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· uuid</span>
+<span class="api-field__requirement api-field__requirement--required">required</span></div>
+  <p class="api-field__description">Identifies the merchant context for the request.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">X-Signature</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement api-field__requirement--required">required</span></div>
+  <p class="api-field__description">Request signature generated from the raw request body using the shared secret key.</p>
+
+</div>
+  </div>
+</section>
+
+<div class="admonition note">
+<p class="admonition-title">Request signature</p>
+<p>This endpoint requires the <code class="language-text highlight">X-Signature</code> header. For signature generation rules, see <a href="../../authentication/">Request Signature Authentication</a>.</p>
+</div>
+<!-- ===================== REQUEST BODY SCHEMA ===================== -->
+
+<section class="api-doc api-schema">
+  <div class="api-schema__header">
+    <h2 class="api-schema__title">Request body</h2>
+    <span class="api-schema__content-type">application/json</span>
+  </div>
+  <p class="api-schema__description">Request body for creating a gate payin order.</p>
+  <div class="api-schema__body">
+    <div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">reference_id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement api-field__requirement--required">required</span></div>
+  <p class="api-field__description">Merchant-side order identifier. Use this value to match the Sensus order with the corresponding order in the merchant system and to prevent duplicate payment requests.</p>
+<p class="api-field__meta">Constraints: <code>0-255 characters; matches [A-Za-z0-9.=-]*</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">currency</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement api-field__requirement--required">required</span></div>
+  <p class="api-field__description">Currency in which the payin order amount is processed.</p>
+<p class="api-field__meta">Possible values:</p><div class="api-field__enum"><code>USD</code><code>EUR</code><code>UAH</code><code>KZT</code><code>USDT_TRON</code></div>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">amount</span>
+<span class="api-field__type">number</span>
+<span class="api-field__requirement api-field__requirement--required">required</span></div>
+  <p class="api-field__description">Payin order amount.</p>
+<p class="api-field__meta">Constraints: <code>Use a dot as the decimal separator; maximum 2 decimal places.</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">merchant_gate_method_id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· uuid</span>
+<span class="api-field__requirement api-field__requirement--required">required</span></div>
+  <p class="api-field__description">Identifier of the merchant gate payment method used to create and process the payin order.</p>
+
+</div>
+
+
+
+<details class="api-object">
+  <summary>
+    <div class="api-object__main">
+      <div class="api-field__line"><span class="api-field__name">payment_method_data</span>
+<span class="api-field__type">object</span>
+<span class="api-field__requirement">optional</span></div>
+      <p class="api-field__description">Additional payment method data used for the selected merchant gate payment method.</p>
+    </div>
+    <span class="api-object__toggle"></span>
+  </summary>
+  <div class="api-object__nested">
+    <div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">payment_url</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">URL of the merchant website or payment page associated with the payment.</p>
+<p class="api-field__meta">Constraints: <code>0-2048 characters</code></p>
+
+</div>
+  </div>
+</details>
+
+
+
+<details class="api-object">
+  <summary>
+    <div class="api-object__main">
+      <div class="api-field__line"><span class="api-field__name">customer</span>
+<span class="api-field__type">object</span>
+<span class="api-field__requirement api-field__requirement--required">required</span></div>
+      <p class="api-field__description">Customer information associated with the payin order.</p>
+    </div>
+    <span class="api-object__toggle"></span>
+  </summary>
+  <div class="api-object__nested">
+    <div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">reference_id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Customer identifier in the merchant system.</p>
+<p class="api-field__meta">Constraints: <code>Matches ^[a-zA-Z0-9_-]{1,64}$</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">first_name</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Customer first name. Use Latin letters and supported special characters only.</p>
+<p class="api-field__meta">Constraints: <code>0-50 characters; Latin letters, spaces, hyphens and apostrophes only.</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">last_name</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Customer last name. Use Latin letters and supported special characters only.</p>
+<p class="api-field__meta">Constraints: <code>0-50 characters; Latin letters, spaces, hyphens and apostrophes only.</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">email</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· email</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Customer email address in a standard email format, such as local-part@domain. The value must contain a local part, the @ symbol, and a valid domain.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">phone</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Customer phone number in international format. The value must start with + and contain digits after the country calling code.</p>
+<p class="api-field__meta">Constraints: <code>Matches ^\+[0-9]{5,30}$</code></p>
+
+</div>
+
+
+
+<details class="api-object">
+  <summary>
+    <div class="api-object__main">
+      <div class="api-field__line"><span class="api-field__name">address</span>
+<span class="api-field__type">object</span>
+<span class="api-field__requirement">optional</span></div>
+      <p class="api-field__description">Customer address information.</p>
+    </div>
+    <span class="api-object__toggle"></span>
+  </summary>
+  <div class="api-object__nested">
+    <div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">country</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Two-letter country code in ISO 3166-1 alpha-2 format.</p>
+<p class="api-field__meta">Example: <code>FR</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">city</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Customer city name.</p>
+<p class="api-field__meta">Constraints: <code>0-100 characters; Latin letters, digits, spaces, hyphens, and dots only.</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">street</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Customer street address.</p>
+<p class="api-field__meta">Constraints: <code>0-255 characters; Latin letters, digits, spaces, hyphens, and dots only.</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">post_code</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Customer postal or ZIP code.</p>
+<p class="api-field__meta">Constraints: <code>0-50 characters</code></p>
+
+</div>
+  </div>
+</details>
+  </div>
+</details>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">callback_url</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">Merchant callback URL used to receive the final status notification for the payin order.</p>
+<p class="api-field__meta">Constraints: <code>0-355 characters</code></p>
+
+</div>
+
+
+
+<details class="api-object">
+  <summary>
+    <div class="api-object__main">
+      <div class="api-field__line"><span class="api-field__name">return_urls</span>
+<span class="api-field__type">object</span>
+<span class="api-field__requirement">optional</span></div>
+      <p class="api-field__description">Merchant return URLs used to redirect the customer after the payment flow reaches a corresponding result.</p>
+    </div>
+    <span class="api-object__toggle"></span>
+  </summary>
+  <div class="api-object__nested">
+    <div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">success</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">URL where the customer is redirected after a successful payment flow.</p>
+<p class="api-field__meta">Constraints: <code>0-355 characters</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">pending</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">URL where the customer is redirected when the payment flow remains pending.</p>
+<p class="api-field__meta">Constraints: <code>0-355 characters</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">fail</span>
+<span class="api-field__type">string</span>
+<span class="api-field__requirement">optional</span></div>
+  <p class="api-field__description">URL where the customer is redirected after a failed payment flow.</p>
+<p class="api-field__meta">Constraints: <code>0-355 characters</code></p>
+
+</div>
+  </div>
+</details>
+  </div>
+</section>
+
+<!-- ===================== RESPONSE SCHEMA ===================== -->
+
+<section class="api-doc api-responses">
+  <h2 class="api-responses__title">Responses</h2>
+  <div class="api-responses__list">
+    <details class="api-response">
+  <summary>
+    <span class="api-response__chevron"></span>
+    <span class="api-status api-status--success">200</span>
+    <span class="api-response__summary-text">OK. Payin order created successfully.</span>
+    <span class="api-response__content-type">application/json</span>
+  </summary>
+  <div class="api-response__body"><p class="api-response__description">Returns the created gate payin order object.</p>
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· uuid</span></div>
+  <p class="api-field__description">Unique order identifier generated in Sensus.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">group_id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· uuid</span></div>
+  <p class="api-field__description">Order group identifier. If multiple orders are created together, they share the same group identifier. If the order is created separately, the group identifier is the same as the order ID.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">reference_id</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Order reference identifier provided by the merchant system.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">status</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· enum</span></div>
+  <p class="api-field__description">Current status of the payin order.</p>
+<p class="api-field__meta">Possible values:</p><div class="api-field__enum"><code>CREATED</code><code>IN_PROGRESS</code><code>PROCESS_PENDING</code><code>SUCCESS</code><code>FAILED</code><code>CLOSED</code></div>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">payment_source</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· enum</span></div>
+  <p class="api-field__description">Payment source used for the order. The value identifies the payment flow or source type used to process the payin order.</p>
+<p class="api-field__meta">Possible values:</p><div class="api-field__enum"><code>CARD</code><code>P2P</code><code>CRYPTO</code><code>PHONE</code><code>PIX</code><code>BLIK</code></div>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">currency</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· enum</span></div>
+  <p class="api-field__description">Order currency.</p>
+<p class="api-field__meta">Possible values:</p><div class="api-field__enum"><code>USD</code><code>EUR</code><code>UAH</code><code>KZT</code><code>USDT_TRON</code></div>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">amount</span>
+<span class="api-field__type">number</span></div>
+  <p class="api-field__description">Order amount. Use a dot as the decimal separator. The value can include up to two digits after the decimal point.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">merchant_id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· uuid</span></div>
+  <p class="api-field__description">Merchant identifier.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">merchant_gate_method_id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· uuid</span></div>
+  <p class="api-field__description">ID of the merchant gate payment method used to create the order.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">payment_method_id</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· uuid</span></div>
+  <p class="api-field__description">Payment method identifier.</p>
+
+</div>
+
+
+
+<details class="api-object">
+  <summary>
+    <div class="api-object__main">
+      <div class="api-field__line"><span class="api-field__name">customer</span>
+<span class="api-field__type">object</span></div>
+      <p class="api-field__description">Customer information associated with the order.</p>
+    </div>
+    <span class="api-object__toggle"></span>
+  </summary>
+  <div class="api-object__nested">
+    <div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">reference_id</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Customer reference identifier provided by the merchant system.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">first_name</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Customer first name. Use Latin letters and supported special characters only.</p>
+<p class="api-field__meta">Constraints: <code>0-50 characters</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">last_name</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Customer last name. Use Latin letters and supported special characters only.</p>
+<p class="api-field__meta">Constraints: <code>0-50 characters</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">email</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· email</span></div>
+  <p class="api-field__description">Customer email address. The value must be a valid email address format and include a local part, the @ symbol, and a domain.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">phone</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Customer phone number in international format.</p>
+<p class="api-field__meta">Constraints: <code>Matches ^\+[0-9]{5,30}$</code></p>
+
+</div>
+
+
+
+<details class="api-object">
+  <summary>
+    <div class="api-object__main">
+      <div class="api-field__line"><span class="api-field__name">address</span>
+<span class="api-field__type">object</span></div>
+      <p class="api-field__description">Customer address information.</p>
+    </div>
+    <span class="api-object__toggle"></span>
+  </summary>
+  <div class="api-object__nested">
+    <div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">country</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Two-letter country code in ISO 3166-1 alpha-2 format.</p>
+<p class="api-field__meta">Example: <code>FR</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">city</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Customer city. Use Latin letters, digits, dashes, and dots only.</p>
+<p class="api-field__meta">Constraints: <code>0-100 characters</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">street</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Customer street address. Use Latin letters, digits, dashes, and dots only.</p>
+<p class="api-field__meta">Constraints: <code>0-255 characters</code></p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">post_code</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">Customer postal code.</p>
+<p class="api-field__meta">Constraints: <code>0-50 characters</code></p>
+
+</div>
+  </div>
+</details>
+  </div>
+</details>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">pay_url</span>
+<span class="api-field__type">string</span></div>
+  <p class="api-field__description">URL of the payment page where the merchant should redirect the customer to complete the payment.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">create_date</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· date-time</span></div>
+  <p class="api-field__description">Date and time when the order was created.</p>
+
+</div>
+
+
+
+<div class="api-field">
+  <div class="api-field__line"><span class="api-field__name">update_date</span>
+<span class="api-field__type">string</span>
+<span class="api-field__format">· date-time</span></div>
+  <p class="api-field__description">Date and time when the order was last updated. For this endpoint, the value is the same as create_date when the order is created.</p>
+
+</div></div>
+</details>
+  </div>
+</section>
+
+<div class="api-reference-clear"></div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+        
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="../.." class="md-footer__link md-footer__link--prev" aria-label="Previous: Getting Started">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Getting Started
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../submit-gate-payin-card-data/" class="md-footer__link md-footer__link--next" aria-label="Next: Submit Gate Payin Card Data">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Submit Gate Payin Card Data
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Sensus © 2026. All rights reserved
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://www.facebook.com/profile.php?id=61586790779199" target="_blank" rel="noopener" title="Facebook" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256c0 120 82.7 220.8 194.2 248.5V334.2h-52.8V256h52.8v-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287v175.9C413.8 494.8 512 386.9 512 256"></path></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.instagram.com/sensus.tech/" target="_blank" rel="noopener" title="Instagram" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M224.3 141a115 115 0 1 0-.6 230 115 115 0 1 0 .6-230m-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1-.6-149.2m93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1-53.6 0m129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8M399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1"></path></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/company/paymentswithsensus/" target="_blank" rel="noopener" title="LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"></path></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tracking", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy", "content.code.select"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../assets/javascripts/tables.js"></script>
+      
+        <script src="../../assets/javascripts/api-components.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "fade"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
